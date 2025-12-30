@@ -1,0 +1,22 @@
+.descChild1{
+    height: 50px;
+    overflow-x: hidden;
+}
+.descChild1 li{
+    font-size: 12px;
+}
+#ruleBookButton{
+    margin-right: 10px;
+}
+@media only screen and (max-width: 600px){
+    .descChild1{
+        justify-content: start;
+        overflow-x: auto;
+    }
+    .descChild1 li{
+        font-size: 10px;
+    }
+    .leftDesc{
+        height: 320px;
+    }
+}
